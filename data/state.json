@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_at": "2026-11-28T22:32:21.041Z",
+  "synced_at": "2026-12-01T07:09:23.008Z",
   "user": {
     "id": 1009342,
     "username": "1009342",
@@ -8,9 +8,9 @@
   },
   "summary": {
     "wish": 10,
+    "dropped": 1,
     "on_hold": 0,
     "done": 259,
-    "dropped": 1,
     "doing": 12
   },
   "watching": [
