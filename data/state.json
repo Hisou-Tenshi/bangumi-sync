@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_at": "2026-12-02T14:00:01.325Z",
+  "synced_at": "2026-12-03T18:21:39.348Z",
   "user": {
     "id": 1009342,
     "username": "1009342",
@@ -8,10 +8,10 @@
   },
   "summary": {
     "wish": 10,
-    "doing": 12,
     "done": 259,
-    "dropped": 1,
-    "on_hold": 0
+    "on_hold": 0,
+    "doing": 12,
+    "dropped": 1
   },
   "watching": [
     {
@@ -20,11 +20,11 @@
       "name_cn": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
       "air_date": "2026-10-06",
       "eps": 25,
-      "ep_status": 8,
+      "ep_status": 9,
       "rate": 0,
       "comment": "",
       "private": false,
-      "updated_at": "2026-12-01T23:54:13+08:00"
+      "updated_at": "2026-12-02T23:44:07+08:00"
     },
     {
       "subject_id": 276150,
