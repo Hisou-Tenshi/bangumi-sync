@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_at": "2026-12-09T01:59:30.627Z",
+  "synced_at": "2026-12-10T06:21:30.012Z",
   "user": {
     "id": 1009342,
     "username": "1009342",
@@ -15,16 +15,28 @@
   },
   "watching": [
     {
+      "subject_id": 554779,
+      "name": "生徒会にも穴はある！",
+      "name_cn": "学生会也有洞！",
+      "air_date": "2026-10-03",
+      "eps": 12,
+      "ep_status": 9,
+      "rate": 0,
+      "comment": "",
+      "private": false,
+      "updated_at": "2026-12-09T16:25:54+08:00"
+    },
+    {
       "subject_id": 624085,
       "name": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
       "name_cn": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
       "air_date": "2026-10-06",
       "eps": 25,
-      "ep_status": 9,
+      "ep_status": 10,
       "rate": 0,
       "comment": "",
       "private": false,
-      "updated_at": "2026-12-02T23:44:07+08:00"
+      "updated_at": "2026-12-09T14:05:41+08:00"
     },
     {
       "subject_id": 276150,
@@ -37,18 +49,6 @@
       "comment": "",
       "private": false,
       "updated_at": "2026-11-23T23:54:29+08:00"
-    },
-    {
-      "subject_id": 554779,
-      "name": "生徒会にも穴はある！",
-      "name_cn": "学生会也有洞！",
-      "air_date": "2026-10-03",
-      "eps": 12,
-      "ep_status": 8,
-      "rate": 0,
-      "comment": "",
-      "private": false,
-      "updated_at": "2026-11-22T16:11:25+08:00"
     },
     {
       "subject_id": 568244,
