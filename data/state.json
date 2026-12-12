@@ -1,19 +1,31 @@
 {
   "version": 1,
-  "synced_at": "2026-12-11T08:08:58.410Z",
+  "synced_at": "2026-12-12T08:20:02.292Z",
   "user": {
     "id": 1009342,
     "username": "1009342",
     "nickname": "全人類都飛上天"
   },
   "summary": {
-    "dropped": 1,
     "wish": 10,
-    "doing": 12,
     "on_hold": 0,
-    "done": 259
+    "done": 259,
+    "dropped": 1,
+    "doing": 12
   },
   "watching": [
+    {
+      "subject_id": 622288,
+      "name": "FX戦士くるみちゃん",
+      "name_cn": "FX战士久留美",
+      "air_date": "2026-10-01",
+      "eps": 12,
+      "ep_status": 11,
+      "rate": 0,
+      "comment": "",
+      "private": false,
+      "updated_at": "2026-12-11T22:48:27+08:00"
+    },
     {
       "subject_id": 554779,
       "name": "生徒会にも穴はある！",
@@ -85,18 +97,6 @@
       "comment": "",
       "private": false,
       "updated_at": "2026-11-21T17:19:46+08:00"
-    },
-    {
-      "subject_id": 622288,
-      "name": "FX戦士くるみちゃん",
-      "name_cn": "FX战士久留美",
-      "air_date": "2026-10-01",
-      "eps": 12,
-      "ep_status": 8,
-      "rate": 0,
-      "comment": "",
-      "private": false,
-      "updated_at": "2026-11-19T22:19:39+08:00"
     },
     {
       "subject_id": 625799,
