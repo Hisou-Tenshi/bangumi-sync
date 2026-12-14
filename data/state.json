@@ -1,19 +1,67 @@
 {
   "version": 1,
-  "synced_at": "2026-12-13T06:32:48.087Z",
+  "synced_at": "2026-12-14T06:37:27.532Z",
   "user": {
     "id": 1009342,
     "username": "1009342",
     "nickname": "全人類都飛上天"
   },
   "summary": {
-    "wish": 10,
-    "doing": 12,
+    "on_hold": 0,
     "dropped": 1,
-    "done": 259,
-    "on_hold": 0
+    "doing": 12,
+    "wish": 10,
+    "done": 259
   },
   "watching": [
+    {
+      "subject_id": 590553,
+      "name": "てつりょー！meet with 鉄道むすめ",
+      "name_cn": "铁旅！meet with 铁道少女",
+      "air_date": "2026-10-08",
+      "eps": 12,
+      "ep_status": 10,
+      "rate": 0,
+      "comment": "",
+      "private": false,
+      "updated_at": "2026-12-14T14:14:18+08:00"
+    },
+    {
+      "subject_id": 625799,
+      "name": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
+      "name_cn": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
+      "air_date": "2026-10-06",
+      "eps": 12,
+      "ep_status": 10,
+      "rate": 0,
+      "comment": "",
+      "private": false,
+      "updated_at": "2026-12-14T09:27:31+08:00"
+    },
+    {
+      "subject_id": 537738,
+      "name": "とある暗部の少女共棲",
+      "name_cn": "某暗部的少女共栖",
+      "air_date": "2026-10-09",
+      "eps": 11,
+      "ep_status": 9,
+      "rate": 0,
+      "comment": "",
+      "private": false,
+      "updated_at": "2026-12-13T23:49:03+08:00"
+    },
+    {
+      "subject_id": 568244,
+      "name": "薬屋のひとりごと 第3期",
+      "name_cn": "药屋少女的呢喃 第三季",
+      "air_date": "2026-10-02",
+      "eps": 12,
+      "ep_status": 11,
+      "rate": 0,
+      "comment": "",
+      "private": false,
+      "updated_at": "2026-12-13T20:55:01+08:00"
+    },
     {
       "subject_id": 622288,
       "name": "FX戦士くるみちゃん",
@@ -61,54 +109,6 @@
       "comment": "",
       "private": false,
       "updated_at": "2026-11-23T23:54:29+08:00"
-    },
-    {
-      "subject_id": 568244,
-      "name": "薬屋のひとりごと 第3期",
-      "name_cn": "药屋少女的呢喃 第三季",
-      "air_date": "2026-10-02",
-      "eps": 12,
-      "ep_status": 8,
-      "rate": 0,
-      "comment": "",
-      "private": false,
-      "updated_at": "2026-11-22T15:36:53+08:00"
-    },
-    {
-      "subject_id": 537738,
-      "name": "とある暗部の少女共棲",
-      "name_cn": "某暗部的少女共栖",
-      "air_date": "2026-10-09",
-      "eps": 11,
-      "ep_status": 7,
-      "rate": 0,
-      "comment": "",
-      "private": false,
-      "updated_at": "2026-11-22T13:43:52+08:00"
-    },
-    {
-      "subject_id": 590553,
-      "name": "てつりょー！meet with 鉄道むすめ",
-      "name_cn": "铁旅！meet with 铁道少女",
-      "air_date": "2026-10-08",
-      "eps": 12,
-      "ep_status": 7,
-      "rate": 0,
-      "comment": "",
-      "private": false,
-      "updated_at": "2026-11-21T17:19:46+08:00"
-    },
-    {
-      "subject_id": 625799,
-      "name": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",
-      "name_cn": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
-      "air_date": "2026-10-06",
-      "eps": 12,
-      "ep_status": 7,
-      "rate": 0,
-      "comment": "",
-      "private": false,
-      "updated_at": "2026-11-19T18:26:57+08:00"
     },
     {
       "subject_id": 643828,
