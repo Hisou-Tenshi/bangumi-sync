@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_at": "2026-12-16T23:09:42.547Z",
+  "synced_at": "2026-12-17T20:40:50.891Z",
   "user": {
     "id": 1009342,
     "username": "1009342",
@@ -8,10 +8,10 @@
   },
   "summary": {
     "wish": 10,
-    "doing": 12,
-    "done": 259,
-    "dropped": 1,
-    "on_hold": 0
+    "on_hold": 0,
+    "doing": 11,
+    "done": 260,
+    "dropped": 1
   },
   "watching": [
     {
@@ -73,18 +73,6 @@
       "comment": "",
       "private": false,
       "updated_at": "2026-12-13T20:55:01+08:00"
-    },
-    {
-      "subject_id": 622288,
-      "name": "FX戦士くるみちゃん",
-      "name_cn": "FX战士久留美",
-      "air_date": "2026-10-01",
-      "eps": 12,
-      "ep_status": 11,
-      "rate": 0,
-      "comment": "",
-      "private": false,
-      "updated_at": "2026-12-11T22:48:27+08:00"
     },
     {
       "subject_id": 554779,
