@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_at": "2026-12-17T20:40:50.891Z",
+  "synced_at": "2026-12-18T20:41:52.289Z",
   "user": {
     "id": 1009342,
     "username": "1009342",
@@ -10,10 +10,22 @@
     "wish": 10,
     "on_hold": 0,
     "doing": 11,
-    "done": 260,
-    "dropped": 1
+    "dropped": 1,
+    "done": 260
   },
   "watching": [
+    {
+      "subject_id": 537738,
+      "name": "とある暗部の少女共棲",
+      "name_cn": "某暗部的少女共栖",
+      "air_date": "2026-10-09",
+      "eps": 11,
+      "ep_status": 10,
+      "rate": 0,
+      "comment": "",
+      "private": false,
+      "updated_at": "2026-12-18T20:44:04+08:00"
+    },
     {
       "subject_id": 624085,
       "name": "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
@@ -49,18 +61,6 @@
       "comment": "",
       "private": false,
       "updated_at": "2026-12-14T09:27:31+08:00"
-    },
-    {
-      "subject_id": 537738,
-      "name": "とある暗部の少女共棲",
-      "name_cn": "某暗部的少女共栖",
-      "air_date": "2026-10-09",
-      "eps": 11,
-      "ep_status": 9,
-      "rate": 0,
-      "comment": "",
-      "private": false,
-      "updated_at": "2026-12-13T23:49:03+08:00"
     },
     {
       "subject_id": 568244,
