@@ -1,19 +1,31 @@
 {
   "version": 1,
-  "synced_at": "2026-12-19T19:54:57.065Z",
+  "synced_at": "2026-12-20T20:13:38.571Z",
   "user": {
     "id": 1009342,
     "username": "1009342",
     "nickname": "全人類都飛上天"
   },
   "summary": {
-    "on_hold": 0,
-    "wish": 10,
     "doing": 11,
+    "done": 260,
     "dropped": 1,
-    "done": 260
+    "wish": 10,
+    "on_hold": 0
   },
   "watching": [
+    {
+      "subject_id": 554779,
+      "name": "生徒会にも穴はある！",
+      "name_cn": "学生会也有洞！",
+      "air_date": "2026-10-03",
+      "eps": 12,
+      "ep_status": 10,
+      "rate": 0,
+      "comment": "",
+      "private": false,
+      "updated_at": "2026-12-20T23:49:33+08:00"
+    },
     {
       "subject_id": 537738,
       "name": "とある暗部の少女共棲",
@@ -73,18 +85,6 @@
       "comment": "",
       "private": false,
       "updated_at": "2026-12-13T20:55:01+08:00"
-    },
-    {
-      "subject_id": 554779,
-      "name": "生徒会にも穴はある！",
-      "name_cn": "学生会也有洞！",
-      "air_date": "2026-10-03",
-      "eps": 12,
-      "ep_status": 9,
-      "rate": 0,
-      "comment": "",
-      "private": false,
-      "updated_at": "2026-12-09T16:25:54+08:00"
     },
     {
       "subject_id": 276150,
