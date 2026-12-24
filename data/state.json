@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "synced_at": "2026-12-23T21:25:57.029Z",
+  "synced_at": "2026-12-24T21:23:30.103Z",
   "user": {
     "id": 1009342,
     "username": "1009342",
     "nickname": "全人類都飛上天"
   },
   "summary": {
-    "wish": 10,
-    "dropped": 1,
-    "doing": 11,
     "on_hold": 0,
-    "done": 260
+    "wish": 10,
+    "doing": 10,
+    "done": 261,
+    "dropped": 1
   },
   "watching": [
     {
@@ -73,18 +73,6 @@
       "comment": "",
       "private": false,
       "updated_at": "2026-12-14T09:27:31+08:00"
-    },
-    {
-      "subject_id": 568244,
-      "name": "薬屋のひとりごと 第3期",
-      "name_cn": "药屋少女的呢喃 第三季",
-      "air_date": "2026-10-02",
-      "eps": 12,
-      "ep_status": 11,
-      "rate": 0,
-      "comment": "",
-      "private": false,
-      "updated_at": "2026-12-13T20:55:01+08:00"
     },
     {
       "subject_id": 276150,
