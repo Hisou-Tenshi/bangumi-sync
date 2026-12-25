@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "synced_at": "2026-12-24T21:23:30.103Z",
+  "synced_at": "2026-12-25T21:25:36.892Z",
   "user": {
     "id": 1009342,
     "username": "1009342",
     "nickname": "全人類都飛上天"
   },
   "summary": {
-    "on_hold": 0,
-    "wish": 10,
     "doing": 10,
-    "done": 261,
-    "dropped": 1
+    "wish": 10,
+    "on_hold": 0,
+    "dropped": 1,
+    "done": 261
   },
   "watching": [
     {
